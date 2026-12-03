@@ -18,6 +18,7 @@ def boot_django():
     settings.configure(
         BASE_DIR=BASE_DIR,
         ROOT_URLCONF=__name__,
+        TARGET_TYPE='SIDEREAL',
         # SECURITY WARNING: keep the secret key used in production secret! This is an example key for testing only.
         SECRET_KEY='v5j-rg7sc+leg-m+vf947vi34+fs1%+$m%*l%sb7^fnwb$-29y',
         DEBUG=True,
